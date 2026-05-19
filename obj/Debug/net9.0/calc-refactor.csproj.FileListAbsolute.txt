@@ -1,0 +1,14 @@
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\calc-refactor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\calc-refactor.AssemblyInfoInputs.cache
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\calc-refactor.AssemblyInfo.cs
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\calc-refactor.csproj.CoreCompileInputs.cache
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\bin\Debug\net9.0\calc-refactor.exe
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\bin\Debug\net9.0\calc-refactor.deps.json
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\bin\Debug\net9.0\calc-refactor.runtimeconfig.json
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\bin\Debug\net9.0\calc-refactor.dll
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\bin\Debug\net9.0\calc-refactor.pdb
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\calc-refactor.dll
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\refint\calc-refactor.dll
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\calc-refactor.pdb
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\calc-refactor.genruntimeconfig.cache
+C:\Users\50946817880\Desktop\Workspace#\LP\C#\obj\Debug\net9.0\ref\calc-refactor.dll
